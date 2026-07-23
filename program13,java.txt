@@ -1,0 +1,33 @@
+// Parent class
+class Animal {
+    // Method to be overridden
+    public void sound() {
+        System.out.println("Animal makes a sound");
+    }
+}
+// Child class that overrides the sound method
+class Dog extends Animal {
+    public void sound() {
+        System.out.println("Dog barks");
+    }
+}
+class Cat extends Animal {
+   public void sound() {
+        System.out.println("Cat meows");
+    }
+}
+//Main class to demonstrate runtime polymorphism
+class program13{
+public static void main(String[]args){
+//creating references of the parent class 
+Animal myAnimal;
+
+//Assigning Dog object to Animal reference
+myAnimal=new Dog();
+myAnimal sound();//Output:Dog barks
+
+//Assigning Cat object to Animal reference
+myAnimal=newCat();
+myAnimal sound();//Output:Cat meows
+ }
+}
